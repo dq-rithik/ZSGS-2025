@@ -24,9 +24,9 @@ public class Store {
 
     public void displayProducts(){
         System.out.println("Product List");
-        
+
         for(Product product : list){
-            System.out.println(product.productName);
+            System.out.println(product.productName + " - " +"id:" + product.productId + " - " +"Rs." + product.price + " - " + "Nos." + product.quantity);
         }
     }
 }
